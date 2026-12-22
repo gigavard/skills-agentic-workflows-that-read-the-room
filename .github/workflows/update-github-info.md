@@ -26,6 +26,7 @@ tools:
 network:
   allowed:
     - github
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[ai] "
@@ -46,10 +47,12 @@ You are helping to keep the site's GitHub information up to date.
 1. Read the existing context from `notes/mona-notes.md` to understand any special instructions
 2. Fetch the latest posts from https://github.blog/latest/
 3. Fetch the changelog from https://github.blog/changelog/
-4. Update `site/content/github-info.md` with:
+4. Fetch Awesome Copilot workflows from https://awesome-copilot.github.com/workflows/
+5. Update `site/content/github-info.md` with:
    - Latest blog posts (title, URL, summary)
    - Recent changelog entries
+   - Featured Awesome Copilot workflows
    - Any important announcements
-5. Create a pull request with your changes for Mona to review
+6. Create a pull request with your changes for Mona to review
 
 Keep the update focused and informative. Include timestamps where relevant.
